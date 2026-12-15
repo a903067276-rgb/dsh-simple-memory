@@ -4,11 +4,17 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
+> ## ⚠️ DISCONTINUED (2026-12-15)
+>
+> **This project is no longer maintained. The repository is archived and read-only.**
+>
+> - **Last release: v0.9.1** (2026-11-19). No further features, bug fixes, or compatibility updates will be made.
+> - The compatibility notes below describe the last maintained state only; newer DSH versions are not supported.
+> - Thanks to everyone who used it. The code stays available for reference under the MIT license.
+
 [![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
 
 A **simple memory keeper** plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) web: retrieval-style memory with zero-code storage. No database, no vector store — just well-organized markdown files plus a thin plugin that handles the entry points. Normal work is never interrupted; memory accumulates as a **sidecar filesystem** beside your projects, and rules nudge you to record a note from time to time.
-
-> **Status: core pipeline verified (0.2.0), real-world effect still under testing** — see [docs/verification-log](docs/全链路验证记录-2026-08-18.md) for the test run and [docs/design](docs/记忆系统设计说明.md) for how it works.
 
 *Unofficial project: independently developed and maintained by a community member, not an official DeepSeek product.*
 
@@ -83,7 +89,7 @@ Manual install fallback: see [docs/install.md](docs/install.md).
   - ✅ **DSH 0.2.0-rc.1 — verified compatible**: the peer range now covers both lines (`^0.1.7-rc.1 || ^0.2.0-rc.1`), the `@deepseek-ai/dsh-tools` peer appends `|| ^0.2.0-rc.1` too, and `dsh.compatibility.dshReleases` adds `"0.2.0-rc.1": "compatible"` — verified on a real 0.2.0-rc.1 host and a shadow instance. Since 0.2 the host gates profile bundles on peer compatibility and **skips the whole bundle** when the declared range misses the running host, so this range is what keeps the plugin loading.
   - ⚠️ **DSH 0.1.5 and older — install the previous tag `v0.3.8`**: that line keeps the old behavior and uses no 0.1.7-only API.
   - ⛔ **Old plugin releases (up to `v0.3.8`) are not supported on 0.1.7** — the first turn of every session fails (session format V4 rejects the old injected-message source) and settings are lost. Upgrade the plugin together with the host.
-- **Maintenance policy**: this plugin keeps evolving with the latest DSH releases; compatibility with older DSH versions is best-effort only and not guaranteed going forward.
+- **Maintenance policy**: **discontinued on 2026-12-15** — no further updates or compatibility work. The compatibility notes above describe the last maintained state only.
 
 ## How it works
 

@@ -4,11 +4,17 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
+> ## ⚠️ 已停止维护（2026-12-15）
+>
+> **本项目不再维护，仓库已归档、只读。**
+>
+> - **最后版本：v0.9.1**（2026-11-19）。不再新增功能、修复问题或跟进新版 DSH 兼容性。
+> - 下方兼容说明仅是停维时的历史状态；新版 DSH 不再支持。
+> - 感谢使用。代码以 MIT 许可保留，仅供查阅参考。
+
 [![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
 
 面向 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）web 的**简单记忆管家**：检索式记忆，存储零代码。不建数据库、不搞向量检索——就是"组织好的 md 文件 + 一个只管入口的薄插件"。正常干活不受打扰，记忆作为**外挂文件系统**在旁边积累，规则时不时提醒你记一笔。
-
-> **状态：核心链路已通（0.2.0），真实使用效果待长期测试**——测试流程与结果见 [docs/全链路验证记录](docs/全链路验证记录-2026-08-18.md)，设计原理见 [docs/记忆系统设计说明](docs/记忆系统设计说明.md)。
 
 *非官方项目：社区成员独立开发维护，非 DeepSeek 官方产品。*
 
@@ -83,7 +89,7 @@ dsh plugin --profile web add "github:a903067276-rgb/dsh-simple-memory#main"
   - ✅ **DSH 0.2.0-rc.1——已验证兼容**：peer 范围同时覆盖两条线（`^0.1.7-rc.1 || ^0.2.0-rc.1`），`@deepseek-ai/dsh-tools` 的 peer 也追加了 `|| ^0.2.0-rc.1`；`dsh.compatibility.dshReleases` 矩阵新增 `"0.2.0-rc.1": "compatible"`——已在 0.2.0-rc.1 真机 + 影子实例验证。0.2 起宿主对 profile bundle 做 peer 门禁，范围不覆盖当前运行时会**整个跳过加载**，靠这个范围插件才会被加载。
   - ⚠️ **DSH 0.1.5 及更早——请装上一版 tag `v0.3.8`**：那条线保持原行为，不含任何 0.1.7 专用 API。
   - ⛔ **旧版本插件（≤ `v0.3.8`）在 0.1.7 上不受支持**——每个会话的首轮直接失败（会话格式 V4 拒收旧的注入消息 source），设置也会失效。插件要跟宿主一起升。
-- **维护策略**：本插件将持续跟随 DSH 最新版本演进；对旧版 DSH 的兼容仅是尽力而为、不保证长期有效。
+- **维护策略**：**已于 2026-12-15 停止维护**——不再更新或做兼容性跟进；上方兼容说明只是停维时的历史状态。
 
 ## 工作原理
 
